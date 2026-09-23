@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lqkhoxj.cn/sitemap.xml

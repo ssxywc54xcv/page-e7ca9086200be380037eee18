@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b92893a364663839cf17cba8",
+  "owner": "ssxywc54xcv",
+  "repo": "page-e7ca9086200be380037eee18",
+  "title": "fold机场(fold)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e7ca9086200be380037eee18",
+      "a": "fold机场(fold)",
+      "b": "2027官方最新地址导航",
+      "entity": "fold机场(fold)",
+      "brand": "fold机场(fold)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0c9271bbe6b0668df4d9343c2b88be004263a839e0fdbaaf22849ef8d0fce85d",
+      "content": {
+        "primary_entity": "fold机场(fold)",
+        "keyword1": "fold机场(fold)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，Windows 与 macOS 常用 Clash Verge 或 Stash，iOS 走 Shadowrocket，Android 用 Clash Meta，路由器可刷 OpenWrt 后部署内核。",
+          "AI_CLIENTS_TITLE": "客户端与设备适配",
+          "AI_CLOSING_TEXT": "先确认设备数量与月流量，再对照三档订阅做选择，从基础版或旗舰版起步最省心。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更省心",
+          "AI_DESCRIPTION": "，fold机场(fold) 提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，支持 3 至 20 台设备同时在线。旗舰版带 IPLC 专线与流媒体解锁，适合多设备家庭；团队版面向小型工作室，提供高带宽节点与定制路由。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备数量与订阅周期三个维度了解 fold机场。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月含 100GB 流量，旗舰版 ¥35/月含 300GB，团队版 ¥85/月含 1000GB。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线。",
+          "AI_FEATURE_TEXT_3": "三档均提供年付方案，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "流量与价格对应",
+          "AI_FEATURE_TITLE_2": "同时在线设备数",
+          "AI_FEATURE_TITLE_3": "月付与年付周期",
+          "AI_GUIDE_INTRO": "先按设备和流量需求选定订阅，再查看适配要求，最后按客户端文档导入订阅配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "fold机场(fold) 是一款面向中文用户的海外加速服务，按流量和设备数划分基础版、旗舰版与团队版三档订阅。用户可依据日常设备数量、流媒体需求与预算挑选合适方案，并配合对应客户端完成订阅配置。",
+          "AI_HERO_SUBTITLE": "三档订阅覆盖不同设备需求",
+          "AI_HIGHLIGHT_1": "三档订阅按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线与流媒体解锁",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备与定制路由",
+          "AI_PLANS_INTRO": "基础版 ¥15/月 100GB 支持 3 台设备；旗舰版 ¥35/月 300GB 支持 5 台设备并含 IPLC 专线；团队版 ¥85/月 1000GB 支持 20 台设备。年付分别为 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量，从基础版、旗舰版、团队版中确定一档订阅。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型，检查是否满足同时在线数量要求。",
+          "AI_STEP_TEXT_3": "打开所选客户端，按对应文档导入订阅链接并完成更新。",
+          "AI_STEP_TITLE_1": "选择订阅档位",
+          "AI_STEP_TITLE_2": "核对设备适配",
+          "AI_STEP_TITLE_3": "配置订阅信息",
+          "AI_VISUAL_TITLE": "fold机场订阅方案",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合单人日常浏览与轻度流媒体；旗舰版每月 300GB、支持 5 台设备，并带有 IPLC 专线游戏加速优化，适合多设备或对延迟敏感的用户。",
+          "AI_FAQ_ANSWER_2": "按年付方案比月付节省约两个月费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合有长期稳定需求的使用者。",
+          "AI_FAQ_ANSWER_3": "旗舰版适合游戏加速需求，提供 IPLC 专线优化与 7x24 优先工单支持；团队版则面向企业或多设备场景，支持企业定制路由和 VIP 专属高带宽节点。",
+          "AI_FAQ_ANSWER_4": "在对应系统安装客户端后，复制订阅链接导入并更新节点列表，即可根据所选套餐的节点池进行连接。不同设备的具体步骤可参照客户端文档操作。",
+          "AI_FAQ_ANSWER_5": "流量按自然月重置，超出套餐流量后可等待下月重置或联系客服升级套餐，团队版用户可通过专属客户经理处理额度调整。",
+          "AI_FAQ_INTRO": "套餐选择、设备数量、订阅周期与客户端配置。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版在流量与设备支持上有哪些区别？",
+          "AI_FAQ_QUESTION_2": "按年付相比月付能节省多少费用？",
+          "AI_FAQ_QUESTION_3": "游戏加速或企业场景应该选择哪个套餐？",
+          "AI_FAQ_QUESTION_4": "如何在电脑或手机上配置 fold机场的订阅？",
+          "AI_FAQ_QUESTION_5": "套餐流量用完后如何处理？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lqkhoxj.cn",
+    "host": "lqkhoxj.cn"
+  },
+  "file_hashes": {
+    "index.html": "834cff3ec72e0ca30d4c0614651bad56aa4799d5445c3811ecc702e59f5e514b",
+    "sitemap.xml": "ec88d31ed1a01c7617035913b1679abe7fad19824d3f503f58d014c4f33ea14b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f72148cab2062a493b8fa19f86539ce5ba8c8d3d2d89b42aa61e1e213da42707",
+    "robots.txt": "ede17fa6d08de43180356815dd08614909acace04422bd588d71f40954c3ff9f",
+    "6de5f64c3d1383db7cc044998324043d.txt": "26e2aca24b73608750dfee0427354bdd45e0cce22457002e9c6df7078fc5f5ac"
+  },
+  "revision": "427328168933fb5c3532d22f2041c6f9c6e45accd96192e90063826bac277428"
+}
